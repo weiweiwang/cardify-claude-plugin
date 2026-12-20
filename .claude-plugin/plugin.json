@@ -1,0 +1,15 @@
+{
+  "name": "cardify-mistake-notebook",
+  "version": "1.0.0",
+  "description": "Connect your Cardify practice-question notebook to Claude. Find saved questions and worked solutions, see cumulative counts by topic, and save or update practice questions at your request. Intended for adults, including parents organizing study materials.",
+  "author": {
+    "name": "Pengjun Su",
+    "email": "support@blynkai.app",
+    "url": "https://cardify.blynkai.app/"
+  },
+  "homepage": "https://cardify.blynkai.app/",
+  "displayName": "Cardify",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://cardify.blynkai.app/privacy",
+  "supportUrl": "https://cardify.blynkai.app/"
+}

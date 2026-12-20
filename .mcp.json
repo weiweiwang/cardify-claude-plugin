@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cardify": {
+      "type": "http",
+      "url": "https://api.incubator.blynkai.app/v1/cardify/mcp"
+    }
+  }
+}
